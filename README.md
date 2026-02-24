@@ -5,7 +5,6 @@ Connects to an IMAP mail server, fetches PDF attachments from emails, and saves 
 - **No third-party dependencies** — stdlib only (Python 3.7+)
 - **Cross-platform** — works on macOS, Linux, and Windows
 - **Resumable** — tracks the last seen email UID so it picks up where it left off
-- **Safe shutdown** — Ctrl+C stops gracefully after the current file is saved
 
 ## Usage
 
@@ -30,8 +29,6 @@ python imap_pdf_fetcher.py \
   --blocking \
   --interval 30
 ```
-
-Press **Ctrl+C** to stop. The script finishes writing the current file and exits.
 
 ### All options
 
